@@ -1,0 +1,180 @@
+body{
+    margin: 0;
+    padding: 0;
+    
+}
+.container{
+    width: 85%;
+    margin: auto;
+}
+#container{
+  width: 85%;
+  margin: auto;
+  padding: 16px 0;
+  background-color: #FFFFFF;
+
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.btn button{
+    background-color: #30B868;
+    border-radius: 4px;
+    padding: 12px 16px;
+    border: none;
+    cursor: pointer;
+}
+.btn button a{
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight:bold;
+}
+.navbar .logo{
+    height: 60px;
+    width: 140px;
+}
+.nav ul{
+    display: flex;
+    list-style: none;
+    gap: 32px;
+
+}
+.nav ul a{
+    text-decoration: none;
+    color: #000000;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 152%;          
+}
+#Banner{
+   max-width: 88%;
+   text-align: center;
+   padding: 70px 120px 134px;
+   background-image: url("../assets/hero-bg.png");
+   gap: 16px;
+}
+.banner-section button{
+    font-size: 16px;
+    font-weight: 600px;
+    padding: 8px 16px;
+    color: #30B868;background-color: #FFFFFF;
+    border-radius: 15px;
+}
+.banner-section h1{
+    font-size: 72px;
+    font-weight:700px ;
+    line-height: 60px;
+    color: #FFFFFF;
+}
+.banner-section .span{
+    color: #30B868;
+}
+.banner-section p{
+    font-size: 18px;
+    font-weight: 500px;
+    line-height: 24px;
+    color: #FFFFFF;
+}
+.vault{
+    padding: 12px 6px;
+    border-radius: 4px;
+    background-color: #30B868;
+    color: #FFFFFF;
+    gap: 10px;
+    border: 1px ;
+}
+.works{
+    color: #FFFFFF;
+    background-color: #00000000;
+    padding: 12px 6px;
+    border-radius: 4px;
+    border: 1px solid;
+}
+#note{
+    text-align: center;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.card-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+.card{
+    width: 320px;
+    height: 220px;
+    background-color: aquamarine;
+    text-align: center;
+    padding: 15px;
+}
+.card *{
+    margin-bottom: 20px;
+}
+.card-img{
+    width: 60px;
+    height: 60px;
+    background-color: #F95555;
+    border-radius: 50%;
+    display: inline-block;
+}
+.card-img img{
+    padding-top: 15px;;
+}
+#note-section , #brain{
+    margin-bottom: 80px;
+}
+.brain-parents{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+.brain-img img{
+    width: 550px;
+    border-radius: 10px;
+}
+.arrow-parents{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+#about{
+    margin-bottom: 80px;
+    background-color: #F7F6F2;
+    text-align: center;
+    padding: 120px;
+}
+#about h2{
+    margin-bottom: 30px;
+}
+#footer{
+    background-color:#001931 ;
+}
+#footer-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px;
+}
+.footer-icon h2{
+    color: #F7F6F2;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.footer-icon i{
+    color: #F7F6F2;
+    font-size: 20px;
+}
+#copy{
+    text-align: center;
+    color: #F7F6F2;
+    padding-bottom: 20px;
+    border-top:1px solid #FFFFFF ;
+    padding-top: 20px;
+}
